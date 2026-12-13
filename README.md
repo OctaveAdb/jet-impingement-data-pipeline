@@ -8,13 +8,16 @@ thermocouple temperatures, electrical-power and pumping-pressure logs) into
 spatially-resolved thermal and aerodynamic fields, with **first-order
 uncertainty propagated end-to-end**.
 
-> **Method & code only — no data, no results.**
-> The study these scripts were written for is currently **under peer review at
-> the *International Journal of Heat and Mass Transfer* (IJHMT)**. To respect the
-> review embargo, this repository contains **only the processing code and the
-> method**. It ships with **no measured data, no calibration data, and no
-> results** (no reduced tables, no figures, no fitted values). The scripts are
-> the machinery that *produces* results from data you supply yourself.
+> **Method & code only: no data, no results.**
+> The study these scripts were written for is not published, and no article
+> is planned. The measured data and the results stay with the research project,
+> so this repository contains **only the processing code and the method**. It
+> ships with **no measured data, no calibration data, and no results** (no
+> reduced tables, no figures, no fitted values). The scripts are the machinery
+> that *produces* results from data you supply yourself.
+
+> **Status: final.** This repository is complete and no longer maintained. No
+> further updates are planned; it stays online as a reference for the method.
 
 The pipeline was built to make one thing explicit: **how a measurement is
 reduced, and what each reduced number is worth.** Every derived quantity
@@ -114,8 +117,8 @@ The parameter names the loaders expect are documented inline in
 - **In scope:** the reduction methods, the uncertainty framework, the file
   parsers, and the visualisation code.
 - **Out of scope (never committed):** any measured or reduced data
-  (`.thA`/`.asA`/`.csv`/`.mat`/`.xlsx`), calibration data, result figures, and
-  the manuscript. A strict [`.gitignore`](.gitignore) enforces this.
+  (`.thA`/`.asA`/`.csv`/`.mat`/`.xlsx`), calibration data and result figures.
+  A strict [`.gitignore`](.gitignore) enforces this.
 
 ## License
 
